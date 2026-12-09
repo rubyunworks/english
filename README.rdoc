@@ -1,5 +1,23 @@
 = English
 
+<b>This project is retired.</b> The gem name +english+ was given to the Ruby
+core team at their request, for Ruby's own English.rb, so this library
+can no longer be released under it. Its last release was 0.6.3, in 2010,
+and it depends on the Language gem, which is retired too.
+
+The parts of most general use now live in
+{Ruby Facets}[https://github.com/rubyworks/facets]:
+
+* <tt>Integer#numeral</tt> spells a number out in words.
+* <tt>String#soundex</tt> gives a word's Soundex code.
+* <tt>String#stem</tt> is the Porter stemmer (<tt>require 'facets/string/stem'</tt>).
+* +Inflect+ gives plurals and singulars (<tt>require 'facets/inflect'</tt>).
+* <tt>Array#conjoin</tt> does what +conjunction+ did, and <tt>Integer#ordinal</tt>
+  what +ordinal+ did.
+
+For Metaphone and Double Metaphone see the {Text}[https://github.com/threedaymonk/text]
+gem, from which they came. The rest of this page is as it was.
+
 * home: http://rubyworks.github.com/english
 * work: http://github.com/rubyworks/english
 
